@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>RecipeFetch Privacy Policy</h1>
-<p class="meta"><strong>Effective date:</strong> 17 July 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 17 July 2026</p>
+<p class="meta"><strong>Effective date:</strong> 17 July 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 26 July 2026</p>
 
 <p>RecipeFetch (&ldquo;the App&rdquo;) is operated by <strong>TruePoint AI</strong> (ABN 49&nbsp;549&nbsp;377&nbsp;502), based in Australia (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what information we collect when you use the App, how we use it, and the choices you have. Contact: <a href="mailto:sanchit@truepointai.com.au">sanchit@truepointai.com.au</a>.</p>
 
@@ -19,11 +19,13 @@
 <p><strong>Subscription information.</strong> If you subscribe to RecipeFetch Pro, your purchase is processed by Apple. Our subscription partner RevenueCat receives your user ID and subscription status (e.g. active, expired) so we can unlock Pro features. We never see or store your payment card details.</p>
 <p><strong>Usage information needed to run the service.</strong> We record how many recipe extractions you have used (to enforce free-trial and Pro limits) and the URLs you submit for extraction (to process your request and to serve previously-extracted recipes faster from a shared cache).</p>
 <p><strong>Optional analytics (off by default).</strong> Analytics collection is <strong>opt-in</strong> and controlled by the &ldquo;Share analytics&rdquo; toggle in Settings. If — and only if — you turn it on, we collect: recipe URLs extracted, saved and viewed; search terms used in your library; screens visited and session timestamps; view durations; a random device identifier; your user ID; and your approximate location (country, region and city, estimated from your IP address by the ipapi.co service). We use this to understand which recipes and features are popular, including aggregated regional trends. We do not collect precise GPS location. You can turn analytics off at any time in Settings.</p>
+<p><strong>Crash and error diagnostics.</strong> When the App hits an error or crashes, we collect technical diagnostics through Sentry so we can fix it: the error type and message, a stack trace, the App version and build number, the over-the-air update identifier, your device model and operating system version, and a limited trail of the technical events immediately before the failure — which screens were opened, and the addresses of network requests made (addresses only, not their contents). We have configured the App not to send your email address, your account identifier, your recipe content, or its own log output, and we do not use crash data for advertising or tracking. This collection is <strong>separate from the optional analytics above and is not controlled by the &ldquo;Share analytics&rdquo; toggle</strong>: declining analytics should not mean we are unable to tell that the App is broken for you.</p>
 
 <h2>2. How we use your information</h2>
 <ul>
 <li>To provide the App: extract recipes, sync your library, enforce usage limits, manage your subscription.</li>
 <li>To improve the App: aggregated, opt-in analytics as described above.</li>
+<li>To diagnose and fix crashes and errors, using the technical diagnostics described above.</li>
 <li>To communicate with you about your account (e.g. password reset).</li>
 <li>We do <strong>not</strong> sell your personal information, and we do not use it for third-party advertising.</li>
 </ul>
@@ -40,6 +42,7 @@
 <tr><td>RevenueCat</td><td>Subscription management</td><td>User ID, subscription status</td></tr>
 <tr><td>Apple / Google</td><td>Sign-in and payments</td><td>Per their own privacy policies</td></tr>
 <tr><td>ipapi.co</td><td>Approximate location from IP (analytics only, opt-in)</td><td>IP address</td></tr>
+<tr><td>Sentry</td><td>Crash and error diagnostics</td><td>Error details and stack traces, App and device version, random installation identifier (not your account identity or recipe content)</td></tr>
 <tr><td>Apify</td><td>Retrieving content from the URL you submit</td><td>The URL (not your identity)</td></tr>
 <tr><td>Google (Gemini)</td><td>AI recipe extraction</td><td>Content of the submitted URL (not your identity)</td></tr>
 </table>
@@ -50,6 +53,7 @@
 <ul>
 <li>Account information and your recipe library: kept while your account is active.</li>
 <li>Analytics events: kept for 24 months, then deleted or fully anonymised.</li>
+<li>Crash and error diagnostics: retained by Sentry for up to 90 days, then deleted automatically.</li>
 <li>Shared recipe cache: extracted recipes are cached by source URL (not linked to your identity in the cache) to avoid re-processing; cached entries may be retained for as long as the service operates.</li>
 </ul>
 
