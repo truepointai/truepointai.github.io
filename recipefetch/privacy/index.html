@@ -9,16 +9,17 @@
 <body>
 <main>
 <h1>RecipeFetch Privacy Policy</h1>
-<p class="meta"><strong>Effective date:</strong> 17 July 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 4 September 2026</p>
+<p class="meta"><strong>Effective date:</strong> 17 July 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 18 December 2026</p>
 
 <p>RecipeFetch (&ldquo;the App&rdquo;) is operated by <strong>Metrium AI Pty Ltd</strong> (ACN 701&nbsp;291&nbsp;438), based in Australia (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what information we collect when you use the App, how we use it, and the choices you have. Contact: <a href="mailto:recipefetch@metrium.com.au">recipefetch@metrium.com.au</a>.</p>
 
 <h2>1. Information we collect</h2>
 <p><strong>Account information (required to use the App).</strong> When you create an account we collect your email address, and — if you sign in with Google or Apple — your name and email address as shared by that provider. We assign you a unique account identifier (user ID).</p>
 <p><strong>Your recipe library.</strong> Recipes you extract and save are stored in your account in our cloud database so they sync across sign-ins. A saved recipe includes the source URL and the extracted recipe content. We do not access your library except to operate the service.</p>
+<p><strong>Text you paste.</strong> Instead of a link, you can paste or share recipe text into the App (for example from a message, a note or a caption). We send that text to our AI provider to turn it into a recipe and save the resulting recipe to your library. We do not add pasted text to our recipe database or to the shared cache, and we do not use it for anything else. Please don&rsquo;t paste other people&rsquo;s personal information (such as names, phone numbers or addresses) along with a recipe.</p>
 <p><strong>Subscription information.</strong> If you subscribe to RecipeFetch Pro, your purchase is processed by Apple (App Store) or Google (Google Play), depending on where you installed the App. Our subscription partner RevenueCat receives your user ID and subscription status (e.g. active, expired) so we can unlock Pro features. We never see or store your payment card details.</p>
 <p><strong>Usage information needed to run the service.</strong> We record how many recipe extractions you have used (to enforce free-trial and Pro limits) and the URLs you submit for extraction (to process your request and to serve previously-extracted recipes faster from a shared cache).</p>
-<p><strong>Optional analytics (off by default).</strong> Analytics collection is <strong>opt-in</strong> and controlled by the &ldquo;Share analytics&rdquo; toggle in Settings. If — and only if — you turn it on, we collect: recipe URLs extracted, saved and viewed; search terms used in your library; screens visited and session timestamps; view durations; a random device identifier; your user ID; and your approximate location (country, region and city, estimated from your IP address by the ipapi.co service). We use this to understand which recipes and features are popular, including aggregated regional trends. We do not collect precise GPS location. You can turn analytics off at any time in Settings.</p>
+<p><strong>Optional analytics (off by default).</strong> Analytics collection is <strong>opt-in</strong> and controlled by the &ldquo;Share analytics&rdquo; toggle in Settings. After your first recipe, the App asks you once whether you want to share analytics; it stays off unless you choose to share, and your answer can be changed in Settings at any time. If — and only if — you turn it on, we collect: recipe URLs extracted, saved and viewed; search terms used in your library; screens visited and session timestamps; view durations; a random device identifier; your user ID; and your approximate location (country, region and city, estimated from your IP address by the ipapi.co service). We use this to understand which recipes and features are popular, including aggregated regional trends. We do not collect precise GPS location. You can turn analytics off at any time in Settings.</p>
 <p><strong>Crash and error diagnostics.</strong> When the App hits an error or crashes, we collect technical diagnostics through Sentry so we can fix it: the error type and message, a stack trace, the App version and build number, the over-the-air update identifier, your device model and operating system version, and a limited trail of the technical events immediately before the failure — which screens were opened, and the addresses of network requests made (addresses only, not their contents). We have configured the App not to send your email address, your account identifier, your recipe content, or its own log output, and we do not use crash data for advertising or tracking. This collection is <strong>separate from the optional analytics above and is not controlled by the &ldquo;Share analytics&rdquo; toggle</strong>: declining analytics should not mean we are unable to tell that the App is broken for you.</p>
 
 <h2>2. How we use your information</h2>
@@ -31,20 +32,26 @@
 </ul>
 
 <h2>3. AI processing</h2>
-<p>Recipe content is generated by artificial intelligence. When you submit a URL, the page or video transcript is retrieved and processed by Google&rsquo;s Gemini model to produce a structured recipe. Your account identity is not sent to the AI model; only the content of the URL you submitted is processed. Nutrition figures and allergen warnings are AI estimates — see the disclaimer in the <a href="../terms/">Terms of Use</a>.</p>
+<p>Recipe content is generated by artificial intelligence, using Google&rsquo;s Gemini model:</p>
+<ul>
+<li><strong>Web pages and YouTube videos:</strong> the page or the video&rsquo;s transcript is retrieved and processed to produce a structured recipe.</li>
+<li><strong>TikTok and Instagram posts:</strong> the public post (its video, caption and cover image) is retrieved, and the AI watches the video and reads the caption to produce the recipe. It also looks at the cover image to find where the dish is, so the App can frame the picture around it.</li>
+<li><strong>Text you paste:</strong> the text is processed to produce the recipe.</li>
+</ul>
+<p>Your account identity is not sent to the AI model; only the content you submitted is processed. We use Google&rsquo;s paid API service, under terms that do not allow Google to use this content to improve its products. Nutrition figures and allergen warnings are AI estimates — see the disclaimer in the <a href="../terms/">Terms of Use</a>.</p>
 
 <h2>4. Service providers</h2>
 <p>We share information with providers who process it on our behalf:</p>
 <div class="table-wrap">
 <table>
 <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
-<tr><td>Supabase</td><td>Database, authentication, hosting</td><td>Account info, recipe library, usage counts, analytics</td></tr>
+<tr><td>Supabase</td><td>Database, authentication, hosting, image storage</td><td>Account info, recipe library, usage counts, analytics, stored cover images of TikTok and Instagram posts</td></tr>
 <tr><td>RevenueCat</td><td>Subscription management</td><td>User ID, subscription status</td></tr>
 <tr><td>Apple / Google</td><td>Sign-in and payments</td><td>Per their own privacy policies</td></tr>
 <tr><td>ipapi.co</td><td>Approximate location from IP (analytics only, opt-in)</td><td>IP address</td></tr>
 <tr><td>Sentry</td><td>Crash and error diagnostics</td><td>Error details and stack traces, App and device version, random installation identifier (not your account identity or recipe content)</td></tr>
 <tr><td>Apify</td><td>Retrieving content from the URL you submit</td><td>The URL (not your identity)</td></tr>
-<tr><td>Google (Gemini)</td><td>AI recipe extraction</td><td>Content of the submitted URL (not your identity)</td></tr>
+<tr><td>Google (Gemini)</td><td>AI recipe extraction</td><td>Content of the submitted URL (including a TikTok or Instagram post&rsquo;s video, caption and cover image) or the text you paste (not your identity)</td></tr>
 </table>
 </div>
 <p>Some providers store data outside Australia (e.g. the United States). Where they do, we rely on their standard data-protection commitments.</p>
@@ -54,7 +61,8 @@
 <li>Account information and your recipe library: kept while your account is active.</li>
 <li>Analytics events: kept for 24 months, then deleted or fully anonymised.</li>
 <li>Crash and error diagnostics: retained by Sentry for up to 90 days, then deleted automatically.</li>
-<li>Shared recipe cache: extracted recipes are cached by source URL (not linked to your identity in the cache) to avoid re-processing; cached entries may be retained for as long as the service operates.</li>
+<li>Shared recipe cache: extracted recipes are cached by source URL (not linked to your identity in the cache) to avoid re-processing; cached entries may be retained for as long as the service operates. For TikTok and Instagram posts, we keep a copy of the post&rsquo;s cover image with the cached recipe, because the platforms&rsquo; own image links stop working after a few days. Creators can ask us to remove a cached recipe or image (see the takedown section of the <a href="../terms/">Terms of Use</a>).</li>
+<li>Processing records: our servers keep a technical record of each extraction request (your user ID, the link or pasted text, and the result) for up to 14 days to diagnose failures, then delete it automatically.</li>
 </ul>
 
 <h2>6. Deleting your account and data</h2>
@@ -71,6 +79,7 @@
 
 <h2>10. Changes</h2>
 <p>We will post any changes to this policy at this URL and update the date above. Material changes will be flagged in the App.</p>
+<p><strong>What changed on 18 December 2026:</strong> the App can now read TikTok and Instagram posts and recipe text you paste; we keep a copy of TikTok and Instagram cover images; we described how long processing records are kept; and the App now asks once whether you want to share analytics (still off unless you choose it).</p>
 </main>
 <footer>
 <p>Metrium AI Pty Ltd · ACN 701 291 438 · <a href="mailto:recipefetch@metrium.com.au">recipefetch@metrium.com.au</a> · <a href="../terms/">Terms of Use</a></p>
